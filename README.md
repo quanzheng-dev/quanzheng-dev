@@ -1,4 +1,4 @@
-<p align="left"><img src="assets/profile-hero.svg" width="1200" alt="Hi, I'm Leo — Embedded Firmware Engineer. STM32, FreeRTOS, Bootloader and Embedded Runtime. TigerOS is Planned."><br><img src="assets/technology-tags.svg" width="1200" alt="STM32, FreeRTOS, Bootloader planned, LVGL, lwIP, C, Keil and Git"></p>
+<p align="left"><img src="assets/profile-hero.svg" width="1200" alt="Hi, I'm Leo — Embedded Firmware Engineer. STM32, FreeRTOS, Bootloader and Embedded Networking."><br><img src="assets/technology-tags.svg" width="1200" alt="STM32, FreeRTOS, Bootloader planned, LVGL, lwIP, C, Keil and Git"></p>
 
 <table>
 <tr>
@@ -13,7 +13,6 @@
 <li>STM32 firmware architecture</li>
 <li>FreeRTOS-based embedded systems</li>
 <li>Bootloader / IAP design <em>(planned)</em></li>
-<li>Embedded runtime / VM design <em>(planned)</em></li>
 <li>Embedded networking with lwIP / Ethernet</li>
 </ul>
 </td>
@@ -36,14 +35,6 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="#tigeros-roadmap">TigerOS</a> <img src="assets/status-planned.svg" width="63" alt="Planned"></h3>
-<img align="right" src="assets/tigeros-project.svg" width="132" alt="TigerOS planned architecture illustration">
-<p>A lightweight programmable embedded runtime for Cortex-M MCUs.</p>
-<p><strong>Planned:</strong> VM, bytecode and application lifecycle. No public implementation yet.</p>
-<p><code>STM32F407</code> <code>FreeRTOS</code> <code>LVGL</code> <code>VM</code> <code>Bytecode</code></p>
-<p align="right"><a href="#tigeros-roadmap">Planned architecture →</a><br><sub>Repository not public yet</sub></p>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/quanzheng810-blip/stm32f407-template/tree/main/bootloader">STM32 Bootloader &amp; IAP</a> <img src="assets/status-planned.svg" width="63" alt="Planned"></h3>
 <img align="right" src="assets/bootloader-project.svg" width="132" alt="Planned UART firmware update and Bootloader APP layout">
 <p>Firmware update direction for STM32F407. The public repository currently contains a scaffold.</p>
@@ -51,8 +42,6 @@
 <p><code>STM32F407</code> <code>Bootloader</code> <code>UART IAP</code></p>
 <p align="right"><a href="https://github.com/quanzheng810-blip/stm32f407-template/tree/main/bootloader">View public scaffold →</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/quanzheng810-blip/f407-camera-system">STM32F407 Camera System</a> <img src="assets/status-progress.svg" width="82" alt="In Progress"></h3>
 <img align="right" src="assets/camera-adapter-preview.png" width="132" alt="Camera adapter assembly diagram from the real repository, not a hardware photo">
@@ -61,7 +50,9 @@
 <p><code>STM32F407</code> <code>FreeRTOS</code> <code>LVGL</code> <code>lwIP</code> <code>Ethernet</code></p>
 <p align="right"><a href="https://github.com/quanzheng810-blip/f407-camera-system">View repository →</a></p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" width="100%" valign="top">
 <h3><a href="https://github.com/quanzheng810-blip/iPhone-ServiceTool">iPhone-ServiceTool</a> <img src="assets/status-early.svg" width="128" alt="Early Development"></h3>
 <img align="right" src="assets/iphone-project.svg" width="132" alt="HC32L021 IDLE to SELECT state machine; execution is pending">
 <p>HC32L021 device-control foundation with button debounce, LED timing and non-blocking state handling.</p>
@@ -71,16 +62,6 @@
 </td>
 </tr>
 </table>
-
-<details id="tigeros-roadmap">
-<summary><strong>TigerOS — Planned architecture &amp; roadmap</strong></summary>
-
-<h3>Planned Runtime Roadmap</h3>
-<p>All components below are design directions, not implemented features or released versions.</p>
-<img src="assets/tigeros-architecture.svg" width="900" alt="Planned flow: compiler, bytecode and verifier, virtual machine, devices and lifecycle, FreeRTOS, STM32F407">
-<p><strong>Planned sequence:</strong> runtime core → bytecode VM → device manager → LVGL integration → runtime debugging.</p>
-
-</details>
 
 <table>
 <tr>
@@ -98,7 +79,6 @@
 <td width="50%" valign="top">
 <h3>Current Engineering Direction</h3>
 <ul>
-<li>Embedded runtime architecture</li>
 <li>RTOS task and service coordination</li>
 <li>Firmware update / Bootloader design</li>
 <li>Embedded networking</li>
@@ -125,4 +105,4 @@
 </tr>
 </table>
 
-<sub>TigerOS and a standalone Bootloader repository will take priority when their public implementations become available.</sub>
+<sub>A standalone Bootloader repository will take priority when its public implementation becomes available.</sub>
